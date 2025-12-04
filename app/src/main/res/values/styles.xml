@@ -3,4 +3,16 @@
     <style name="Theme.HuertoHogar" parent="android:Theme.Material.Light.NoActionBar">
         <item name="colorPrimary">@color/green_primary</item>
     </style>
+
+    <!-- Splash Screen Theme con animación mejorada -->
+    <style name="Theme.HuertoHogar.Splash" parent="Theme.SplashScreen">
+        <!-- Fondo verde suave -->
+        <item name="windowSplashScreenBackground">#E8F5E9</item>
+        <!-- Icono del splash con animación -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_huerto_hogar</item>
+        <!-- Duración de la animación más larga para mejor efecto -->
+        <item name="windowSplashScreenAnimationDuration">1500</item>
+        <!-- Color del fondo post-splash -->
+        <item name="postSplashScreenTheme">@style/Theme.HuertoHogar</item>
+    </style>
 </resources>

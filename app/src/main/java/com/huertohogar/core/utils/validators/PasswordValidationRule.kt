@@ -4,13 +4,13 @@ class PasswordValidationRule : ValidationRule<String> {
     override fun validate(password: String): ValidationResult {
         return when {
             password.length < 6 -> {
-                ValidationResult.Error("Password must be at least 6 characters")
+                ValidationResult.Error("La contraseña debe tener al menos 6 caracteres")
             }
             !password.any { it.isDigit() } -> {
-                ValidationResult.Error("Password must contain at least one number")
+                ValidationResult.Error("La contraseña debe contener al menos un número")
             }
             !password.any { it.isLetter() } -> {
-                ValidationResult.Error("Password must contain at least one letter")
+                ValidationResult.Error("La contraseña debe contener al menos una letra")
             }
             else -> {
                 ValidationResult.Success(password)

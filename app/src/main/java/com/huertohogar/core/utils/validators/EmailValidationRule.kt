@@ -7,7 +7,7 @@ class EmailValidationRule : ValidationRule<String> {
         return if (Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
             ValidationResult.Success(email)
         } else {
-            ValidationResult.Error("Please enter a valid email address")
+            ValidationResult.Error("Por favor, ingresa un correo electrónico válido")
         }
     }
 }

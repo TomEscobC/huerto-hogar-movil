@@ -1,6 +1,7 @@
 package com.huertohogar
 
 import android.app.Application
+import com.huertohogar.core.di.AppContainer
 import com.huertohogar.core.firebase.FirebaseUtil
 
 class HuertoHogarApplication : Application() {
@@ -8,5 +9,7 @@ class HuertoHogarApplication : Application() {
         super.onCreate()
         // Initialize Firebase
         FirebaseUtil.initializeFirebase(this)
+        // Initialize DI container
+        AppContainer.initialize(this)
     }
 }

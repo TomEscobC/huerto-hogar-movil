@@ -5,7 +5,7 @@ class RequiredFieldValidationRule : ValidationRule<String> {
         return if (text.isNotBlank()) {
             ValidationResult.Success(text)
         } else {
-            ValidationResult.Error("This field is required")
+            ValidationResult.Error("Este campo es obligatorio")
         }
     }
 }

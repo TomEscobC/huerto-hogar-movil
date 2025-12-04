@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Círculo de fondo verde claro -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0" />
+
+    <!-- Círculo interior verde -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M100,100m-75,0a75,75 0,1 1,150 0a75,75 0,1 1,-150 0" />
+
+    <!-- Casa (representa hogar) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,45 L55,80 L55,130 L90,130 L90,100 L110,100 L110,130 L145,130 L145,80 Z" />
+
+    <!-- Techo de la casa -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M100,35 L45,75 L50,80 L100,45 L150,80 L155,75 Z" />
+
+    <!-- Hoja izquierda (representa huerto) -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M65,135 Q50,120 55,105 Q60,90 75,95 Q80,105 75,115 Q70,125 65,135 Z" />
+
+    <!-- Hoja derecha -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M135,135 Q150,120 145,105 Q140,90 125,95 Q120,105 125,115 Q130,125 135,135 Z" />
+
+    <!-- Tallo central -->
+    <path
+        android:fillColor="#43A047"
+        android:strokeWidth="3"
+        android:strokeColor="#43A047"
+        android:pathData="M100,130 L100,155" />
+
+    <!-- Hoja central pequeña -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M100,145 Q85,140 90,130 Q95,138 100,140 Q105,138 110,130 Q115,140 100,145 Z" />
+</vector>

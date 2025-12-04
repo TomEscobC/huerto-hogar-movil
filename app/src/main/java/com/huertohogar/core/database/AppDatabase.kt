@@ -5,26 +5,26 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 import android.content.Context
-import com.huertohogar.core.database.dao.GardenEntryDao
-import com.huertohogar.core.database.dao.MaintenanceRecordDao
-import com.huertohogar.core.database.dao.PlantTypeDao
-import com.huertohogar.data.models.GardenEntry
-import com.huertohogar.data.models.MaintenanceRecord
-import com.huertohogar.data.models.PlantType
+import com.huertohogar.core.database.dao.ProductDao
+import com.huertohogar.core.database.dao.CartItemDao
+import com.huertohogar.core.database.dao.OrderDao
+import com.huertohogar.data.models.Product
+import com.huertohogar.data.models.CartItem
+import com.huertohogar.data.models.Order
 import java.time.Instant
 import java.time.LocalDateTime
 import java.time.ZoneOffset
 
 @Database(
-    entities = [GardenEntry::class, PlantType::class, MaintenanceRecord::class],
+    entities = [Product::class, CartItem::class, Order::class],
     version = 1,
     exportSchema = false
 )
 @TypeConverters(Converters::class)
 abstract class AppDatabase : RoomDatabase() {
-    abstract fun gardenEntryDao(): GardenEntryDao
-    abstract fun plantTypeDao(): PlantTypeDao
-    abstract fun maintenanceRecordDao(): MaintenanceRecordDao
+    abstract fun productDao(): ProductDao
+    abstract fun cartItemDao(): CartItemDao
+    abstract fun orderDao(): OrderDao
     
     companion object {
         @Volatile

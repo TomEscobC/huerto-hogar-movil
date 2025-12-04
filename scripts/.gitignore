@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+
+# Service Account Key (NUNCA subir a git)
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+
+# Results
+upload-results.json
+
+# Logs
+*.log
+npm-debug.log*

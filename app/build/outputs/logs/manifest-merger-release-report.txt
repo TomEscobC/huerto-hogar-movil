@@ -1,0 +1,1001 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:2:1-35:12
+INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:2:1-35:12
+INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:2:1-35:12
+INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:2:1-35:12
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/3a5abee1549ef1ac10675af92550ff82/transformed/navigation-common-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/e276b909036ba24e910a1c1906fa90d1/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/6307dd4e42ca0ed6c8699a565bea2fb8/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/1466c921d85b4c96374e536168cb4df2/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/a6041ddd4102ece157b24061e58722cc/transformed/jetified-navigation-compose-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.maps.android:maps-compose:4.3.0] /Users/mimacbook/.gradle/caches/transforms-3/e41138d1d005e46d0835c310c5874f5b/transformed/jetified-maps-compose-4.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3:1.1.2] /Users/mimacbook/.gradle/caches/transforms-3/f652e1948f071b4fefff32baf9349f55/transformed/jetified-material3-1.1.2/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/3225c0862cadc3c6e369bc224aedb56b/transformed/jetified-coil-compose-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/82e925f11ebf093fe1b19bc328c95e37/transformed/jetified-coil-compose-base-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/8d6b1504a84afb00c2b0041871dc6574/transformed/jetified-animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/ca4a946a9672aa6a663b7b51778f689d/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/4d0a23257e59c8a2b848f18ce7f89d04/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/7bb38244055f930c316e62923ca2f574/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/84fbf2330721dd09309cdbabf41e36ca/transformed/jetified-animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/8c9ae2fb76b4bb1ed91d64c3877482b7/transformed/jetified-foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/7bbde83a19391b34fda6b02fa90d4312/transformed/jetified-foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/95fffffcdb141c21eecf6506c023f8ea/transformed/jetified-ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/5e31a822a48dbfb216529a68ea71f3b7/transformed/jetified-ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/b56216a9f2a9120542ee5b6ca708652e/transformed/jetified-ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/bac6c30558f6cd89518d751a9a94d0e7/transformed/jetified-ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/4f8afaaa47b56186482215ce751b8b54/transformed/jetified-ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/406f3dbbd2c2ce7ab4a1e47052ac367d/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/mimacbook/.gradle/caches/transforms-3/adf6c728fd2dc08161a1e1263d230213/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.ui:ui-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/c887272595b7bf0076e11256594d4e4d/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-video:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/8da3f79b1bf5df3a185c1e462d956e99/transformed/jetified-camera-video-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/37fbdbc43ca9d186083f797ca89972a7/transformed/jetified-camera-lifecycle-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/a85d551d32d970a112fdf5af290be665/transformed/jetified-camera-view-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/a4bcfd7e6e9cc88aa4bed3678cf449d7/transformed/jetified-coil-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/2e15985e8ea470d1432c284dbe1a4b25/transformed/jetified-coil-base-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/mimacbook/.gradle/caches/transforms-3/34d58f830181c7e33de301597e57c19b/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d41114880b6923358be4349331201051/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.maps.android:maps-ktx:5.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7ea8a4ff4a1e1202853743b5881dfaa8/transformed/jetified-maps-ktx-5.0.0/AndroidManifest.xml:18:1-23:12
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-location:21.0.1] /Users/mimacbook/.gradle/caches/transforms-3/ad25eed1ce5be04310427dea16df5312/transformed/jetified-play-services-location-21.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:15:1-39:12
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:15:1-34:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mimacbook/.gradle/caches/transforms-3/f1108f28ecf71f42efae90e44c35aa54/transformed/jetified-firebase-appcheck-interop-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/mimacbook/.gradle/caches/transforms-3/102d48b17ea3028bee64195911d5967d/transformed/jetified-firebase-database-collection-18.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:17.4.0] /Users/mimacbook/.gradle/caches/transforms-3/0d7edf3cbcf79cd07618cbb1f19213df/transformed/jetified-play-services-auth-api-phone-17.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/dd5640d4fec63404f0dd83157b1fe558/transformed/jetified-firebase-analytics-21.5.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:17:1-43:12
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7dbe6d031f7e3b93cf4dee19768a173e/transformed/jetified-firebase-auth-interop-20.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:15:1-41:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/e6eb4ef0c9b6100979590df9a4196f45/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/16386512684083928bbfce8dd0b6410d/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/mimacbook/.gradle/caches/transforms-3/ab5c81d5a1bca100aed2c8f04c3b294b/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mimacbook/.gradle/caches/transforms-3/465a2128e5cb409fd6ac624f9b382c8f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/c13bbe50c5818f48942c5adb7052d995/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/01b10244e82659942f00d0e3b9ecbbc3/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/ea470c6f7f843cc46d163d52718b6b2e/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:17:1-46:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/574820aee6adebfdf2387eca986547fc/transformed/jetified-play-services-measurement-sdk-21.5.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/mimacbook/.gradle/caches/transforms-3/08379d2e59722109615c33e19068671e/transformed/jetified-play-services-stats-17.0.2/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/f7a3193a8dabbbc0558b2903eead3731/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/cfbc14fcce8fc925bbabad1a20708c01/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/b05bd43fe2efedda071cbfe622064a6a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/61cf7bc0625a155a816bd19b491e6cba/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/fa1ff3e7fdb3f7a2af7a9f61fadd81cd/transformed/jetified-ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] /Users/mimacbook/.gradle/caches/transforms-3/7fd5f938b692b4ff22f3383f61ca6d8d/transformed/jetified-recaptcha-18.1.2/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.play:integrity:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/58c7501e4d3645d7c46b119c3116cc7e/transformed/jetified-integrity-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/574ad461cb34e79b06cf2f1bb63f7a14/transformed/jetified-firebase-installations-interop-17.1.1/AndroidManifest.xml:15:1-19:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/mimacbook/.gradle/caches/transforms-3/66d82c5cadada4f7415f3ff24531d925/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7500996292402c756f477479a6b05e01/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/36a737a7f33d4957179f1ccc1198848e/transformed/jetified-play-services-measurement-base-21.5.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/mimacbook/.gradle/caches/transforms-3/109435a6a38a1473715a06f439eda682/transformed/jetified-firebase-measurement-connector-19.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/mimacbook/.gradle/caches/transforms-3/e289fa9e8a9e9f4c8f86fa29afc3c04b/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/10f3487a1f1a262f59bfdfc846dcd352/transformed/jetified-activity-1.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/a980b3cd326fcdcdac442d600cf08e0f/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/6f57cc3feaff1f33d818771a1d5888eb/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/addc15e9342064da2e86ed73056a1104/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/bef9a147f5a5fcf10232f98810726f3b/transformed/jetified-runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-livedata:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/069b54ef29d3e31572a06f655797547b/transformed/jetified-runtime-livedata-1.5.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/2a0f571a08f53cc6db75e3dd86b107d5/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/84f558a7716295ba2b4434e27c677e18/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/5c876c05f5741d4f2fb3bc723f71050a/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/17a6ca41846d0fadf2da6df3f656042d/transformed/browser-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/e093546b0955c385f7adf9d399982e30/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/6de6960f489d57d4c858350c478b47f7/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/f4395681cb7d771f63004a1d49114a59/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/4cdc93131dca97c74348289aaa85dba1/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/357ff56edde7a98992a8a871b436532f/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/1e0262cf37e7a1915e16796079d3ec01/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/11d6e0553c3a929a29a40944f13ac317/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/09f26b09c5a376d076db1d889eca91dc/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/68bc4f9cc6d89d973928ea4f0e8b4684/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/2544408da1f980b71ca62729fff80074/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/mimacbook/.gradle/caches/transforms-3/08c629599fa7a05f02e93ace0dc310bf/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/mimacbook/.gradle/caches/transforms-3/2f80b1cfac1f924d8149ca4c9e639f78/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/mimacbook/.gradle/caches/transforms-3/9790765beff41a51f3c3ab7efd082173/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/2567de907f0c283359e51bb2243e5728/transformed/jetified-annotation-experimental-1.3.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mimacbook/.gradle/caches/transforms-3/1b1656cc9756d57c698d582448192305/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:17.1.5] /Users/mimacbook/.gradle/caches/transforms-3/fbc2460c7da090c8ef607638180dc3b0/transformed/jetified-firebase-components-17.1.5/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/dda081fab01386ccac55f5f05df746c9/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/174cb2248fc09d5596802b3c7d3c91a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.databinding:viewbinding:7.4.2] /Users/mimacbook/.gradle/caches/transforms-3/c13b4e327eb25ae4cb74ad3590b6b920/transformed/jetified-viewbinding-7.4.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/4cd8c5145f8ef5ce7a7a76ad42e49081/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/97a50433ecc517ac95fac73f4b988db1/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/cb6ca8daf8344b8a0fc25e1b13394ebc/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/mimacbook/.gradle/caches/transforms-3/ed57de7cca1c21f0063d3c68167bb0be/transformed/exifinterface-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/8de2544b08a23236fae604a3ef05f3fa/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/24d1098a0674914ea0dd5a4fb02c1f72/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/13dda7110d918c2a0ed319a0216cf623/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [io.grpc:grpc-android:1.52.1] /Users/mimacbook/.gradle/caches/transforms-3/09406c0b43d6525e3d41a15cec5fdea7/transformed/jetified-grpc-android-1.52.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/5f277e01073e2ecffe4f1886f31eb548/transformed/jetified-protolite-well-known-types-18.0.0/AndroidManifest.xml:2:1-11:12
+	package
+		INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:5:5-67
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:22:5-67
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] /Users/mimacbook/.gradle/caches/transforms-3/7fd5f938b692b4ff22f3383f61ca6d8d/transformed/jetified-recaptcha-18.1.2/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] /Users/mimacbook/.gradle/caches/transforms-3/7fd5f938b692b4ff22f3383f61ca6d8d/transformed/jetified-recaptcha-18.1.2/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:7:5-81
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:7:22-78
+uses-permission#android.permission.CAMERA
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:8:5-65
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:8:22-62
+uses-feature#android.hardware.camera
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:10:5-85
+	android:required
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:10:58-82
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:10:19-57
+application
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:12:5-33:19
+INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:12:5-33:19
+MERGED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-location:21.0.1] /Users/mimacbook/.gradle/caches/transforms-3/ad25eed1ce5be04310427dea16df5312/transformed/jetified-play-services-location-21.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:21.0.1] /Users/mimacbook/.gradle/caches/transforms-3/ad25eed1ce5be04310427dea16df5312/transformed/jetified-play-services-location-21.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:26:5-37:19
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:26:5-37:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mimacbook/.gradle/caches/transforms-3/f1108f28ecf71f42efae90e44c35aa54/transformed/jetified-firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mimacbook/.gradle/caches/transforms-3/f1108f28ecf71f42efae90e44c35aa54/transformed/jetified-firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/dd5640d4fec63404f0dd83157b1fe558/transformed/jetified-firebase-analytics-21.5.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/dd5640d4fec63404f0dd83157b1fe558/transformed/jetified-firebase-analytics-21.5.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:29:5-41:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:29:5-41:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7dbe6d031f7e3b93cf4dee19768a173e/transformed/jetified-firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7dbe6d031f7e3b93cf4dee19768a173e/transformed/jetified-firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:22:5-39:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/574820aee6adebfdf2387eca986547fc/transformed/jetified-play-services-measurement-sdk-21.5.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/574820aee6adebfdf2387eca986547fc/transformed/jetified-play-services-measurement-sdk-21.5.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/mimacbook/.gradle/caches/transforms-3/08379d2e59722109615c33e19068671e/transformed/jetified-play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/mimacbook/.gradle/caches/transforms-3/08379d2e59722109615c33e19068671e/transformed/jetified-play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.play:integrity:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/58c7501e4d3645d7c46b119c3116cc7e/transformed/jetified-integrity-1.1.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/58c7501e4d3645d7c46b119c3116cc7e/transformed/jetified-integrity-1.1.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/mimacbook/.gradle/caches/transforms-3/66d82c5cadada4f7415f3ff24531d925/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/mimacbook/.gradle/caches/transforms-3/66d82c5cadada4f7415f3ff24531d925/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7500996292402c756f477479a6b05e01/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7500996292402c756f477479a6b05e01/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/36a737a7f33d4957179f1ccc1198848e/transformed/jetified-play-services-measurement-base-21.5.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/36a737a7f33d4957179f1ccc1198848e/transformed/jetified-play-services-measurement-base-21.5.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/mimacbook/.gradle/caches/transforms-3/109435a6a38a1473715a06f439eda682/transformed/jetified-firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/mimacbook/.gradle/caches/transforms-3/109435a6a38a1473715a06f439eda682/transformed/jetified-firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/174cb2248fc09d5596802b3c7d3c91a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/174cb2248fc09d5596802b3c7d3c91a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/97a50433ecc517ac95fac73f4b988db1/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/97a50433ecc517ac95fac73f4b988db1/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:20:9-35
+	android:label
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:18:9-41
+	android:fullBackupContent
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:16:9-54
+	android:roundIcon
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:19:9-54
+	tools:targetApi
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:22:9-29
+	android:icon
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:17:9-43
+	android:allowBackup
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:14:9-35
+	android:theme
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:21:9-49
+	android:dataExtractionRules
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:15:9-65
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:13:9-47
+activity#com.huertohogar.MainActivity
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:23:9-32:20
+	android:windowSoftInputMode
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:27:13-55
+	android:exported
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:26:13-60
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:24:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:28:13-31:29
+action#android.intent.action.MAIN
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:29:17-69
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:29:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:30:17-77
+	android:name
+		ADDED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:30:27-74
+uses-sdk
+INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml
+INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/3a5abee1549ef1ac10675af92550ff82/transformed/navigation-common-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/3a5abee1549ef1ac10675af92550ff82/transformed/navigation-common-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/e276b909036ba24e910a1c1906fa90d1/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/e276b909036ba24e910a1c1906fa90d1/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/6307dd4e42ca0ed6c8699a565bea2fb8/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/6307dd4e42ca0ed6c8699a565bea2fb8/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/1466c921d85b4c96374e536168cb4df2/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/1466c921d85b4c96374e536168cb4df2/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/a6041ddd4102ece157b24061e58722cc/transformed/jetified-navigation-compose-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.6] /Users/mimacbook/.gradle/caches/transforms-3/a6041ddd4102ece157b24061e58722cc/transformed/jetified-navigation-compose-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [com.google.maps.android:maps-compose:4.3.0] /Users/mimacbook/.gradle/caches/transforms-3/e41138d1d005e46d0835c310c5874f5b/transformed/jetified-maps-compose-4.3.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.maps.android:maps-compose:4.3.0] /Users/mimacbook/.gradle/caches/transforms-3/e41138d1d005e46d0835c310c5874f5b/transformed/jetified-maps-compose-4.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.2] /Users/mimacbook/.gradle/caches/transforms-3/f652e1948f071b4fefff32baf9349f55/transformed/jetified-material3-1.1.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.2] /Users/mimacbook/.gradle/caches/transforms-3/f652e1948f071b4fefff32baf9349f55/transformed/jetified-material3-1.1.2/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/3225c0862cadc3c6e369bc224aedb56b/transformed/jetified-coil-compose-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/3225c0862cadc3c6e369bc224aedb56b/transformed/jetified-coil-compose-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/82e925f11ebf093fe1b19bc328c95e37/transformed/jetified-coil-compose-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/82e925f11ebf093fe1b19bc328c95e37/transformed/jetified-coil-compose-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/8d6b1504a84afb00c2b0041871dc6574/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/8d6b1504a84afb00c2b0041871dc6574/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/ca4a946a9672aa6a663b7b51778f689d/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/ca4a946a9672aa6a663b7b51778f689d/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/4d0a23257e59c8a2b848f18ce7f89d04/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/4d0a23257e59c8a2b848f18ce7f89d04/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/7bb38244055f930c316e62923ca2f574/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/7bb38244055f930c316e62923ca2f574/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/84fbf2330721dd09309cdbabf41e36ca/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/84fbf2330721dd09309cdbabf41e36ca/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/8c9ae2fb76b4bb1ed91d64c3877482b7/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/8c9ae2fb76b4bb1ed91d64c3877482b7/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/7bbde83a19391b34fda6b02fa90d4312/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/7bbde83a19391b34fda6b02fa90d4312/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/95fffffcdb141c21eecf6506c023f8ea/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/95fffffcdb141c21eecf6506c023f8ea/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/5e31a822a48dbfb216529a68ea71f3b7/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/5e31a822a48dbfb216529a68ea71f3b7/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/b56216a9f2a9120542ee5b6ca708652e/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/b56216a9f2a9120542ee5b6ca708652e/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/bac6c30558f6cd89518d751a9a94d0e7/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/bac6c30558f6cd89518d751a9a94d0e7/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/4f8afaaa47b56186482215ce751b8b54/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/4f8afaaa47b56186482215ce751b8b54/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/406f3dbbd2c2ce7ab4a1e47052ac367d/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/406f3dbbd2c2ce7ab4a1e47052ac367d/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/mimacbook/.gradle/caches/transforms-3/adf6c728fd2dc08161a1e1263d230213/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/mimacbook/.gradle/caches/transforms-3/adf6c728fd2dc08161a1e1263d230213/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/c887272595b7bf0076e11256594d4e4d/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/c887272595b7bf0076e11256594d4e4d/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/8da3f79b1bf5df3a185c1e462d956e99/transformed/jetified-camera-video-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/8da3f79b1bf5df3a185c1e462d956e99/transformed/jetified-camera-video-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/37fbdbc43ca9d186083f797ca89972a7/transformed/jetified-camera-lifecycle-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/37fbdbc43ca9d186083f797ca89972a7/transformed/jetified-camera-lifecycle-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/a85d551d32d970a112fdf5af290be665/transformed/jetified-camera-view-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/a85d551d32d970a112fdf5af290be665/transformed/jetified-camera-view-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/a4bcfd7e6e9cc88aa4bed3678cf449d7/transformed/jetified-coil-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/a4bcfd7e6e9cc88aa4bed3678cf449d7/transformed/jetified-coil-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/2e15985e8ea470d1432c284dbe1a4b25/transformed/jetified-coil-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] /Users/mimacbook/.gradle/caches/transforms-3/2e15985e8ea470d1432c284dbe1a4b25/transformed/jetified-coil-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/mimacbook/.gradle/caches/transforms-3/34d58f830181c7e33de301597e57c19b/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/mimacbook/.gradle/caches/transforms-3/34d58f830181c7e33de301597e57c19b/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d41114880b6923358be4349331201051/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d41114880b6923358be4349331201051/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.maps.android:maps-ktx:5.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7ea8a4ff4a1e1202853743b5881dfaa8/transformed/jetified-maps-ktx-5.0.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.maps.android:maps-ktx:5.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7ea8a4ff4a1e1202853743b5881dfaa8/transformed/jetified-maps-ktx-5.0.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-location:21.0.1] /Users/mimacbook/.gradle/caches/transforms-3/ad25eed1ce5be04310427dea16df5312/transformed/jetified-play-services-location-21.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.0.1] /Users/mimacbook/.gradle/caches/transforms-3/ad25eed1ce5be04310427dea16df5312/transformed/jetified-play-services-location-21.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:21:5-23:64
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:21:5-23:64
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mimacbook/.gradle/caches/transforms-3/f1108f28ecf71f42efae90e44c35aa54/transformed/jetified-firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mimacbook/.gradle/caches/transforms-3/f1108f28ecf71f42efae90e44c35aa54/transformed/jetified-firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/mimacbook/.gradle/caches/transforms-3/102d48b17ea3028bee64195911d5967d/transformed/jetified-firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/mimacbook/.gradle/caches/transforms-3/102d48b17ea3028bee64195911d5967d/transformed/jetified-firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-auth-api-phone:17.4.0] /Users/mimacbook/.gradle/caches/transforms-3/0d7edf3cbcf79cd07618cbb1f19213df/transformed/jetified-play-services-auth-api-phone-17.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:17.4.0] /Users/mimacbook/.gradle/caches/transforms-3/0d7edf3cbcf79cd07618cbb1f19213df/transformed/jetified-play-services-auth-api-phone-17.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/dd5640d4fec63404f0dd83157b1fe558/transformed/jetified-firebase-analytics-21.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/dd5640d4fec63404f0dd83157b1fe558/transformed/jetified-firebase-analytics-21.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7dbe6d031f7e3b93cf4dee19768a173e/transformed/jetified-firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7dbe6d031f7e3b93cf4dee19768a173e/transformed/jetified-firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:19:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/e6eb4ef0c9b6100979590df9a4196f45/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/e6eb4ef0c9b6100979590df9a4196f45/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/16386512684083928bbfce8dd0b6410d/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/16386512684083928bbfce8dd0b6410d/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/mimacbook/.gradle/caches/transforms-3/ab5c81d5a1bca100aed2c8f04c3b294b/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/mimacbook/.gradle/caches/transforms-3/ab5c81d5a1bca100aed2c8f04c3b294b/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mimacbook/.gradle/caches/transforms-3/465a2128e5cb409fd6ac624f9b382c8f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mimacbook/.gradle/caches/transforms-3/465a2128e5cb409fd6ac624f9b382c8f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/c13bbe50c5818f48942c5adb7052d995/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/c13bbe50c5818f48942c5adb7052d995/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/01b10244e82659942f00d0e3b9ecbbc3/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/01b10244e82659942f00d0e3b9ecbbc3/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/ea470c6f7f843cc46d163d52718b6b2e/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/ea470c6f7f843cc46d163d52718b6b2e/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/574820aee6adebfdf2387eca986547fc/transformed/jetified-play-services-measurement-sdk-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/574820aee6adebfdf2387eca986547fc/transformed/jetified-play-services-measurement-sdk-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/mimacbook/.gradle/caches/transforms-3/08379d2e59722109615c33e19068671e/transformed/jetified-play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/mimacbook/.gradle/caches/transforms-3/08379d2e59722109615c33e19068671e/transformed/jetified-play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/f7a3193a8dabbbc0558b2903eead3731/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/f7a3193a8dabbbc0558b2903eead3731/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/cfbc14fcce8fc925bbabad1a20708c01/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/cfbc14fcce8fc925bbabad1a20708c01/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/b05bd43fe2efedda071cbfe622064a6a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/b05bd43fe2efedda071cbfe622064a6a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/61cf7bc0625a155a816bd19b491e6cba/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/61cf7bc0625a155a816bd19b491e6cba/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/fa1ff3e7fdb3f7a2af7a9f61fadd81cd/transformed/jetified-ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/fa1ff3e7fdb3f7a2af7a9f61fadd81cd/transformed/jetified-ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] /Users/mimacbook/.gradle/caches/transforms-3/7fd5f938b692b4ff22f3383f61ca6d8d/transformed/jetified-recaptcha-18.1.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] /Users/mimacbook/.gradle/caches/transforms-3/7fd5f938b692b4ff22f3383f61ca6d8d/transformed/jetified-recaptcha-18.1.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/58c7501e4d3645d7c46b119c3116cc7e/transformed/jetified-integrity-1.1.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/58c7501e4d3645d7c46b119c3116cc7e/transformed/jetified-integrity-1.1.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/574ad461cb34e79b06cf2f1bb63f7a14/transformed/jetified-firebase-installations-interop-17.1.1/AndroidManifest.xml:17:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/574ad461cb34e79b06cf2f1bb63f7a14/transformed/jetified-firebase-installations-interop-17.1.1/AndroidManifest.xml:17:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/mimacbook/.gradle/caches/transforms-3/66d82c5cadada4f7415f3ff24531d925/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/mimacbook/.gradle/caches/transforms-3/66d82c5cadada4f7415f3ff24531d925/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7500996292402c756f477479a6b05e01/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7500996292402c756f477479a6b05e01/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/36a737a7f33d4957179f1ccc1198848e/transformed/jetified-play-services-measurement-base-21.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/36a737a7f33d4957179f1ccc1198848e/transformed/jetified-play-services-measurement-base-21.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/mimacbook/.gradle/caches/transforms-3/109435a6a38a1473715a06f439eda682/transformed/jetified-firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/mimacbook/.gradle/caches/transforms-3/109435a6a38a1473715a06f439eda682/transformed/jetified-firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/mimacbook/.gradle/caches/transforms-3/e289fa9e8a9e9f4c8f86fa29afc3c04b/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/mimacbook/.gradle/caches/transforms-3/e289fa9e8a9e9f4c8f86fa29afc3c04b/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/10f3487a1f1a262f59bfdfc846dcd352/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/10f3487a1f1a262f59bfdfc846dcd352/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/a980b3cd326fcdcdac442d600cf08e0f/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/a980b3cd326fcdcdac442d600cf08e0f/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/6f57cc3feaff1f33d818771a1d5888eb/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/mimacbook/.gradle/caches/transforms-3/6f57cc3feaff1f33d818771a1d5888eb/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/addc15e9342064da2e86ed73056a1104/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/addc15e9342064da2e86ed73056a1104/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/bef9a147f5a5fcf10232f98810726f3b/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/bef9a147f5a5fcf10232f98810726f3b/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-livedata:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/069b54ef29d3e31572a06f655797547b/transformed/jetified-runtime-livedata-1.5.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-livedata:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/069b54ef29d3e31572a06f655797547b/transformed/jetified-runtime-livedata-1.5.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/2a0f571a08f53cc6db75e3dd86b107d5/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/2a0f571a08f53cc6db75e3dd86b107d5/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/84f558a7716295ba2b4434e27c677e18/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/84f558a7716295ba2b4434e27c677e18/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/5c876c05f5741d4f2fb3bc723f71050a/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/5c876c05f5741d4f2fb3bc723f71050a/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/17a6ca41846d0fadf2da6df3f656042d/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/17a6ca41846d0fadf2da6df3f656042d/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/e093546b0955c385f7adf9d399982e30/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/e093546b0955c385f7adf9d399982e30/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/6de6960f489d57d4c858350c478b47f7/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mimacbook/.gradle/caches/transforms-3/6de6960f489d57d4c858350c478b47f7/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/f4395681cb7d771f63004a1d49114a59/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/f4395681cb7d771f63004a1d49114a59/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/4cdc93131dca97c74348289aaa85dba1/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/4cdc93131dca97c74348289aaa85dba1/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/357ff56edde7a98992a8a871b436532f/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/357ff56edde7a98992a8a871b436532f/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/1e0262cf37e7a1915e16796079d3ec01/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/1e0262cf37e7a1915e16796079d3ec01/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/11d6e0553c3a929a29a40944f13ac317/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/11d6e0553c3a929a29a40944f13ac317/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/09f26b09c5a376d076db1d889eca91dc/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/09f26b09c5a376d076db1d889eca91dc/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/68bc4f9cc6d89d973928ea4f0e8b4684/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/68bc4f9cc6d89d973928ea4f0e8b4684/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/2544408da1f980b71ca62729fff80074/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/2544408da1f980b71ca62729fff80074/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/mimacbook/.gradle/caches/transforms-3/08c629599fa7a05f02e93ace0dc310bf/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/mimacbook/.gradle/caches/transforms-3/08c629599fa7a05f02e93ace0dc310bf/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/mimacbook/.gradle/caches/transforms-3/2f80b1cfac1f924d8149ca4c9e639f78/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/mimacbook/.gradle/caches/transforms-3/2f80b1cfac1f924d8149ca4c9e639f78/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/mimacbook/.gradle/caches/transforms-3/9790765beff41a51f3c3ab7efd082173/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/mimacbook/.gradle/caches/transforms-3/9790765beff41a51f3c3ab7efd082173/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/2567de907f0c283359e51bb2243e5728/transformed/jetified-annotation-experimental-1.3.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/2567de907f0c283359e51bb2243e5728/transformed/jetified-annotation-experimental-1.3.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mimacbook/.gradle/caches/transforms-3/1b1656cc9756d57c698d582448192305/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mimacbook/.gradle/caches/transforms-3/1b1656cc9756d57c698d582448192305/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:17.1.5] /Users/mimacbook/.gradle/caches/transforms-3/fbc2460c7da090c8ef607638180dc3b0/transformed/jetified-firebase-components-17.1.5/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:17.1.5] /Users/mimacbook/.gradle/caches/transforms-3/fbc2460c7da090c8ef607638180dc3b0/transformed/jetified-firebase-components-17.1.5/AndroidManifest.xml:18:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/dda081fab01386ccac55f5f05df746c9/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/dda081fab01386ccac55f5f05df746c9/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/174cb2248fc09d5596802b3c7d3c91a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/174cb2248fc09d5596802b3c7d3c91a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.databinding:viewbinding:7.4.2] /Users/mimacbook/.gradle/caches/transforms-3/c13b4e327eb25ae4cb74ad3590b6b920/transformed/jetified-viewbinding-7.4.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:7.4.2] /Users/mimacbook/.gradle/caches/transforms-3/c13b4e327eb25ae4cb74ad3590b6b920/transformed/jetified-viewbinding-7.4.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/4cd8c5145f8ef5ce7a7a76ad42e49081/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/4cd8c5145f8ef5ce7a7a76ad42e49081/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/97a50433ecc517ac95fac73f4b988db1/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/97a50433ecc517ac95fac73f4b988db1/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/cb6ca8daf8344b8a0fc25e1b13394ebc/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/cb6ca8daf8344b8a0fc25e1b13394ebc/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/mimacbook/.gradle/caches/transforms-3/ed57de7cca1c21f0063d3c68167bb0be/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/mimacbook/.gradle/caches/transforms-3/ed57de7cca1c21f0063d3c68167bb0be/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/8de2544b08a23236fae604a3ef05f3fa/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/8de2544b08a23236fae604a3ef05f3fa/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/24d1098a0674914ea0dd5a4fb02c1f72/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/24d1098a0674914ea0dd5a4fb02c1f72/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/13dda7110d918c2a0ed319a0216cf623/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mimacbook/.gradle/caches/transforms-3/13dda7110d918c2a0ed319a0216cf623/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [io.grpc:grpc-android:1.52.1] /Users/mimacbook/.gradle/caches/transforms-3/09406c0b43d6525e3d41a15cec5fdea7/transformed/jetified-grpc-android-1.52.1/AndroidManifest.xml:5:5-7:41
+MERGED from [io.grpc:grpc-android:1.52.1] /Users/mimacbook/.gradle/caches/transforms-3/09406c0b43d6525e3d41a15cec5fdea7/transformed/jetified-grpc-android-1.52.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/5f277e01073e2ecffe4f1886f31eb548/transformed/jetified-protolite-well-known-types-18.0.0/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/5f277e01073e2ecffe4f1886f31eb548/transformed/jetified-protolite-well-known-types-18.0.0/AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:23:9-61
+	android:targetSdkVersion
+		INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:24:9-33:19
+	android:enabled
+		ADDED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:31:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:32:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:33:13-75
+	android:name
+		ADDED from [androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:30:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:31:17-103
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] /Users/mimacbook/.gradle/caches/transforms-3/7fd5f938b692b4ff22f3383f61ca6d8d/transformed/jetified-recaptcha-18.1.2/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.1.2] /Users/mimacbook/.gradle/caches/transforms-3/7fd5f938b692b4ff22f3383f61ca6d8d/transformed/jetified-recaptcha-18.1.2/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:24:5-79
+MERGED from [io.grpc:grpc-android:1.52.1] /Users/mimacbook/.gradle/caches/transforms-3/09406c0b43d6525e3d41a15cec5fdea7/transformed/jetified-grpc-android-1.52.1/AndroidManifest.xml:9:5-79
+MERGED from [io.grpc:grpc-android:1.52.1] /Users/mimacbook/.gradle/caches/transforms-3/09406c0b43d6525e3d41a15cec5fdea7/transformed/jetified-grpc-android-1.52.1/AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:23:22-76
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:28:9-32
+queries
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:30:5-34:15
+package#com.google.android.apps.maps
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:9-64
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:18-61
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:39:9-41:40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:40:13-50
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:27:9-36:19
+MERGED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:27:9-36:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:34:9-40:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:34:9-40:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:10:13-84
+meta-data#com.google.firebase.components:com.google.firebase.storage.ktx.FirebaseStorageLegacyRegistrar
+ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:13:17-125
+meta-data#com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar
+ADDED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:30:13-32:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:32:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:31:17-118
+meta-data#com.google.firebase.components:com.google.firebase.storage.StorageRegistrar
+ADDED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:33:13-35:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:35:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:34:17-107
+meta-data#com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar
+ADDED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:13:17-129
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:21:17-111
+meta-data#com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar
+ADDED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:11:13-13:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:13:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:12:17-119
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:53:13-63:29
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:26:17-120
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:28:13-30:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:30:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:29:17-117
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+meta-data#com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsLegacyRegistrar
+ADDED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:11:13-13:85
+	android:value
+		ADDED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:13:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:12:17-129
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:24:22-65
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7500996292402c756f477479a6b05e01/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/mimacbook/.gradle/caches/transforms-3/7500996292402c756f477479a6b05e01/transformed/jetified-play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:25:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:26:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:27:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:27:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:26:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:27:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:28:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/edb7955d162cc65d556033a948f37839/transformed/jetified-play-services-measurement-sdk-api-21.5.0/AndroidManifest.xml:28:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:27:22-79
+property
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:30:9-32:61
+	android:resource
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:32:13-58
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:31:13-65
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:37:13-39:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:39:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:38:17-139
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar
+ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:15:13-17:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:17:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:16:17-130
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:19:17-127
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:36:17-109
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/97a50433ecc517ac95fac73f4b988db1/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mimacbook/.gradle/caches/transforms-3/97a50433ecc517ac95fac73f4b988db1/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d8e810930c8955e8ed84136d2c9e4e8a/transformed/jetified-play-services-measurement-impl-21.5.0/AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:30:13-85
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:35:9-38:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:36:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:39:9-43:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:42:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:43:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:40:13-87
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.huertohogar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.huertohogar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

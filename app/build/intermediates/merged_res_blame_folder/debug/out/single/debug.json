@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.huertohogar.app-merged_res-79:/xml_backup_rules.xml.flat",
+        "source": "com.huertohogar.app-main-81:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.huertohogar.app-merged_res-79:/xml_data_extraction_rules.xml.flat",
+        "source": "com.huertohogar.app-main-81:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.huertohogar.app-merged_res-79:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.huertohogar.app-main-81:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.huertohogar.app-merged_res-79:/drawable_splash_icon.xml.flat",
+        "source": "com.huertohogar.app-main-81:/drawable/splash_icon.xml"
+    },
+    {
+        "merged": "com.huertohogar.app-merged_res-79:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.huertohogar.app-main-81:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.huertohogar.app-merged_res-79:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.huertohogar.app-main-81:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "firebase-setup-scripts",
+  "version": "1.0.0",
+  "description": "Scripts para configurar Firebase Storage y Firestore",
+  "scripts": {
+    "upload": "node upload-images.js",
+    "populate": "node populate-firestore.js",
+    "setup": "npm run upload && npm run populate"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}

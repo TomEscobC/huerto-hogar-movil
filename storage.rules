@@ -1,0 +1,39 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isImage() {
+      return request.resource.contentType.matches('image/.*');
+    }
+
+    function isValidSize() {
+      // Max 5MB
+      return request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // Products images - anyone authenticated can read, only admins can write
+    match /products/{imageId} {
+      allow read: if true; // Public read for product images
+      allow write: if isAuthenticated() && isImage() && isValidSize();
+      // In production, restrict to: if isAuthenticated() && isAdmin() && isImage() && isValidSize();
+    }
+
+    // User profile images
+    match /users/{userId}/{imageId} {
+      allow read: if true; // Public read for profile pictures
+      allow write: if isAuthenticated() && request.auth.uid == userId && isImage() && isValidSize();
+    }
+
+    // Temporary uploads folder
+    match /temp/{imageId} {
+      allow read, write: if isAuthenticated() && isImage() && isValidSize();
+      // These files should be moved to permanent locations or deleted after processing
+    }
+  }
+}

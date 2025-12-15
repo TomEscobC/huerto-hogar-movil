@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "826993935501",
+    "project_id": "huerto-hogar-movil",
+    "storage_bucket": "huerto-hogar-movil.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826993935501:android:81d8179a9ddaaf4821cec4",
+        "android_client_info": {
+          "package_name": "com.huertohogar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfTfD3Uy0z_3nJkdqDDt0nWgnlXoBD7iI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

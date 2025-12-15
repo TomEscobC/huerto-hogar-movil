@@ -41,5 +41,6 @@ class FormValidator {
 
 enum class FormField {
     EMAIL,
-    PASSWORD
+    PASSWORD,
+    OTHER
 }

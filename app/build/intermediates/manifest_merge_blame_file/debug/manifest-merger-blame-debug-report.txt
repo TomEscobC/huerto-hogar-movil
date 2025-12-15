@@ -1,0 +1,480 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.huertohogar"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:5:5-67
+11-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:6:5-79
+12-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:7:5-81
+13-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:7:22-78
+14    <uses-permission android:name="android.permission.CAMERA" />
+14-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:8:5-65
+14-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:8:22-62
+15
+16    <uses-feature
+16-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:10:5-85
+17        android:name="android.hardware.camera"
+17-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:10:19-57
+18        android:required="false" />
+18-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:10:58-82
+19
+20    <!-- Include required permissions for Google Maps API to run. -->
+21    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+21-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:23:5-79
+21-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:23:22-76
+22
+23    <uses-feature
+23-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:26:5-28:35
+24        android:glEsVersion="0x00020000"
+24-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:27:9-41
+25        android:required="true" />
+25-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:28:9-32
+26
+27    <queries>
+27-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:30:5-34:15
+28
+29        <!-- Needs to be explicitly declared on Android R+ -->
+30        <package android:name="com.google.android.apps.maps" />
+30-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:9-64
+30-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:18-61
+31    </queries>
+32
+33    <uses-permission android:name="android.permission.WAKE_LOCK" />
+33-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:24:5-68
+33-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:24:22-65
+34    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+34-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:25:5-79
+34-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:25:22-76
+35    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+35-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:26:5-88
+35-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:26:22-85
+36    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+36-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:27:5-82
+36-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:27:22-79
+37    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+37-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:26:5-110
+37-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:26:22-107
+38
+39    <permission
+39-->[androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+40        android:name="com.huertohogar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+40-->[androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+41        android:protectionLevel="signature" />
+41-->[androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+42
+43    <uses-permission android:name="com.huertohogar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+43-->[androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+43-->[androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+44
+45    <application
+45-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:12:5-33:19
+46        android:name="com.huertohogar.HuertoHogarApplication"
+46-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:13:9-47
+47        android:allowBackup="true"
+47-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:14:9-35
+48        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+48-->[androidx.core:core:1.12.0] /Users/mimacbook/.gradle/caches/transforms-3/809c724f006a06d3e13d2d6ae19f1419/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+49        android:dataExtractionRules="@xml/data_extraction_rules"
+49-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:15:9-65
+50        android:debuggable="true"
+51        android:extractNativeLibs="false"
+52        android:fullBackupContent="@xml/backup_rules"
+52-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:16:9-54
+53        android:icon="@mipmap/ic_launcher"
+53-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:17:9-43
+54        android:label="@string/app_name"
+54-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:18:9-41
+55        android:roundIcon="@mipmap/ic_launcher_round"
+55-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:19:9-54
+56        android:supportsRtl="true"
+56-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:20:9-35
+57        android:testOnly="true"
+58        android:theme="@style/Theme.HuertoHogar" >
+58-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:21:9-49
+59        <activity
+59-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:23:9-32:20
+60            android:name="com.huertohogar.MainActivity"
+60-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:24:13-41
+61            android:exported="true"
+61-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:25:13-36
+62            android:theme="@style/Theme.HuertoHogar.Splash"
+62-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:26:13-60
+63            android:windowSoftInputMode="adjustResize" >
+63-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:27:13-55
+64            <intent-filter>
+64-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:28:13-31:29
+65                <action android:name="android.intent.action.MAIN" />
+65-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:29:17-69
+65-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:29:25-66
+66
+67                <category android:name="android.intent.category.LAUNCHER" />
+67-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:30:17-77
+67-->/Users/mimacbook/Documents/HuertoHogar/huerto-hogar-movil/app/src/main/AndroidManifest.xml:30:27-74
+68            </intent-filter>
+69        </activity>
+70        <activity
+70-->[androidx.compose.ui:ui-tooling-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/3f8b61e00f7e37e0098779dfe1faf4f6/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+71            android:name="androidx.compose.ui.tooling.PreviewActivity"
+71-->[androidx.compose.ui:ui-tooling-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/3f8b61e00f7e37e0098779dfe1faf4f6/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+72            android:exported="true" />
+72-->[androidx.compose.ui:ui-tooling-android:1.5.4] /Users/mimacbook/.gradle/caches/transforms-3/3f8b61e00f7e37e0098779dfe1faf4f6/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+73        <!--
+74        Service for holding metadata. Cannot be instantiated.
+75        Metadata will be merged from other manifests.
+76        -->
+77        <service
+77-->[androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:29:9-33:78
+78            android:name="androidx.camera.core.impl.MetadataHolderService"
+78-->[androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:30:13-75
+79            android:enabled="false"
+79-->[androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:31:13-36
+80            android:exported="false" >
+80-->[androidx.camera:camera-core:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/abf783f9d7707b6ef71c1e3fb0bcfbbf/transformed/jetified-camera-core-1.3.0/AndroidManifest.xml:32:13-37
+81            <meta-data
+81-->[androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:30:13-32:89
+82                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+82-->[androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:31:17-103
+83                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+83-->[androidx.camera:camera-camera2:1.3.0] /Users/mimacbook/.gradle/caches/transforms-3/0b865aaf8b3a6df2926b02856b4bc461/transformed/jetified-camera-camera2-1.3.0/AndroidManifest.xml:32:17-86
+84        </service> <!-- Needs to be explicitly declared on P+ -->
+85        <uses-library
+85-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:39:9-41:40
+86            android:name="org.apache.http.legacy"
+86-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:40:13-50
+87            android:required="false" />
+87-->[com.google.android.gms:play-services-maps:18.2.0] /Users/mimacbook/.gradle/caches/transforms-3/abf5602c804796cef299a18f6c817139/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:41:13-37
+88
+89        <service
+89-->[com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:9:9-15:19
+90            android:name="com.google.firebase.components.ComponentDiscoveryService"
+90-->[com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:10:13-84
+91            android:directBootAware="true"
+91-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:32:13-43
+92            android:exported="false" >
+92-->[com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:11:13-37
+93            <meta-data
+93-->[com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:12:13-14:85
+94                android:name="com.google.firebase.components:com.google.firebase.storage.ktx.FirebaseStorageLegacyRegistrar"
+94-->[com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:13:17-125
+95                android:value="com.google.firebase.components.ComponentRegistrar" />
+95-->[com.google.firebase:firebase-storage-ktx:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c7851dc7f67652f64510d1591ebe4e44/transformed/jetified-firebase-storage-ktx-20.3.0/AndroidManifest.xml:14:17-82
+96            <meta-data
+96-->[com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:30:13-32:85
+97                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+97-->[com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:31:17-118
+98                android:value="com.google.firebase.components.ComponentRegistrar" />
+98-->[com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:32:17-82
+99            <meta-data
+99-->[com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:33:13-35:85
+100                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+100-->[com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:34:17-107
+101                android:value="com.google.firebase.components.ComponentRegistrar" />
+101-->[com.google.firebase:firebase-storage:20.3.0] /Users/mimacbook/.gradle/caches/transforms-3/c23765517bb72dd13576359af0457d7d/transformed/jetified-firebase-storage-20.3.0/AndroidManifest.xml:35:17-82
+102            <meta-data
+102-->[com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:12:13-14:85
+103                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+103-->[com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:13:17-129
+104                android:value="com.google.firebase.components.ComponentRegistrar" />
+104-->[com.google.firebase:firebase-firestore-ktx:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/75181ca59a140750b23bf35abd506813/transformed/jetified-firebase-firestore-ktx-24.10.0/AndroidManifest.xml:14:17-82
+105            <meta-data
+105-->[com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:17:13-19:85
+106                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+106-->[com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:18:17-122
+107                android:value="com.google.firebase.components.ComponentRegistrar" />
+107-->[com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:19:17-82
+108            <meta-data
+108-->[com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:20:13-22:85
+109                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+109-->[com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:21:17-111
+110                android:value="com.google.firebase.components.ComponentRegistrar" />
+110-->[com.google.firebase:firebase-firestore:24.10.0] /Users/mimacbook/.gradle/caches/transforms-3/feff2f4ccd4afefb6e93d0d177f775dd/transformed/jetified-firebase-firestore-24.10.0/AndroidManifest.xml:22:17-82
+111            <meta-data
+111-->[com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:11:13-13:85
+112                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+112-->[com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:12:17-119
+113                android:value="com.google.firebase.components.ComponentRegistrar" />
+113-->[com.google.firebase:firebase-auth-ktx:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/7e11379cd2233860cf30c3aafcb7bbe4/transformed/jetified-firebase-auth-ktx-22.3.0/AndroidManifest.xml:13:17-82
+114            <meta-data
+114-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:69:13-71:85
+115                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+115-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:70:17-109
+116                android:value="com.google.firebase.components.ComponentRegistrar" />
+116-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:71:17-82
+117            <meta-data
+117-->[com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:25:13-27:85
+118                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+118-->[com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:26:17-120
+119                android:value="com.google.firebase.components.ComponentRegistrar" />
+119-->[com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:27:17-82
+120            <meta-data
+120-->[com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:28:13-30:85
+121                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+121-->[com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:29:17-117
+122                android:value="com.google.firebase.components.ComponentRegistrar" />
+122-->[com.google.firebase:firebase-appcheck:17.1.1] /Users/mimacbook/.gradle/caches/transforms-3/414eaacfc834e7a17bff05d2bc1d3fd3/transformed/jetified-firebase-appcheck-17.1.1/AndroidManifest.xml:30:17-82
+123            <meta-data
+123-->[com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:11:13-13:85
+124                android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsLegacyRegistrar"
+124-->[com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:12:17-129
+125                android:value="com.google.firebase.components.ComponentRegistrar" />
+125-->[com.google.firebase:firebase-analytics-ktx:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/d147d010da25d205860ac3a393e70e47/transformed/jetified-firebase-analytics-ktx-21.5.0/AndroidManifest.xml:13:17-82
+126            <meta-data
+126-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:37:13-39:85
+127                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+127-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:38:17-139
+128                android:value="com.google.firebase.components.ComponentRegistrar" />
+128-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:39:17-82
+129            <meta-data
+129-->[com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:15:13-17:85
+130                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+130-->[com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:16:17-130
+131                android:value="com.google.firebase.components.ComponentRegistrar" />
+131-->[com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:17:17-82
+132            <meta-data
+132-->[com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:18:13-20:85
+133                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+133-->[com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:19:17-127
+134                android:value="com.google.firebase.components.ComponentRegistrar" />
+134-->[com.google.firebase:firebase-installations:17.2.0] /Users/mimacbook/.gradle/caches/transforms-3/8a02bbf9e138d5a7508abb60a4beeed9/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:20:17-82
+135            <meta-data
+135-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:12:13-14:85
+136                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+136-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:13:17-116
+137                android:value="com.google.firebase.components.ComponentRegistrar" />
+137-->[com.google.firebase:firebase-common-ktx:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/f542932102c39892a8b6af1ad7ca52bc/transformed/jetified-firebase-common-ktx-20.4.2/AndroidManifest.xml:14:17-82
+138            <meta-data
+138-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:35:13-37:85
+139                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+139-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:36:17-109
+140                android:value="com.google.firebase.components.ComponentRegistrar" />
+140-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:37:17-82
+141        </service>
+142
+143        <activity
+143-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:29:9-46:20
+144            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+144-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:30:13-80
+145            android:excludeFromRecents="true"
+145-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:31:13-46
+146            android:exported="true"
+146-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:32:13-36
+147            android:launchMode="singleTask"
+147-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:33:13-44
+148            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+148-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:34:13-72
+149            <intent-filter>
+149-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:35:13-45:29
+150                <action android:name="android.intent.action.VIEW" />
+150-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:17-69
+150-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:25-66
+151
+152                <category android:name="android.intent.category.DEFAULT" />
+152-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:17-76
+152-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:27-73
+153                <category android:name="android.intent.category.BROWSABLE" />
+153-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:17-78
+153-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:27-75
+154
+155                <data
+155-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:41:17-44:51
+156                    android:host="firebase.auth"
+156-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:42:21-49
+157                    android:path="/"
+157-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:43:21-37
+158                    android:scheme="genericidp" />
+158-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:44:21-48
+159            </intent-filter>
+160        </activity>
+161        <activity
+161-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:47:9-64:20
+162            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+162-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:48:13-79
+163            android:excludeFromRecents="true"
+163-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:49:13-46
+164            android:exported="true"
+164-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:50:13-36
+165            android:launchMode="singleTask"
+165-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:51:13-44
+166            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+166-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:52:13-72
+167            <intent-filter>
+167-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:53:13-63:29
+168                <action android:name="android.intent.action.VIEW" />
+168-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:17-69
+168-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:36:25-66
+169
+170                <category android:name="android.intent.category.DEFAULT" />
+170-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:17-76
+170-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:38:27-73
+171                <category android:name="android.intent.category.BROWSABLE" />
+171-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:17-78
+171-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:39:27-75
+172
+173                <data
+173-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:41:17-44:51
+174                    android:host="firebase.auth"
+174-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:42:21-49
+175                    android:path="/"
+175-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:43:21-37
+176                    android:scheme="recaptcha" />
+176-->[com.google.firebase:firebase-auth:22.3.0] /Users/mimacbook/.gradle/caches/transforms-3/9d9f526654f90d23b64e9963514b7fde/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml:44:21-48
+177            </intent-filter>
+178        </activity>
+179        <activity
+179-->[com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+180            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+180-->[com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+181            android:exported="false"
+181-->[com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+182            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+182-->[com.google.android.gms:play-services-base:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/7953263e83c9d948ada9ece24b60ed73/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+183
+184        <property
+184-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:30:9-32:61
+185            android:name="android.adservices.AD_SERVICES_CONFIG"
+185-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:31:13-65
+186            android:resource="@xml/ga_ad_services_config" />
+186-->[com.google.android.gms:play-services-measurement-api:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/424eceeb6c7e09f359b27859cfbf0b47/transformed/jetified-play-services-measurement-api-21.5.0/AndroidManifest.xml:32:13-58
+187
+188        <provider
+188-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:23:9-28:39
+189            android:name="com.google.firebase.provider.FirebaseInitProvider"
+189-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:24:13-77
+190            android:authorities="com.huertohogar.firebaseinitprovider"
+190-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:25:13-72
+191            android:directBootAware="true"
+191-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:26:13-43
+192            android:exported="false"
+192-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:27:13-37
+193            android:initOrder="100" />
+193-->[com.google.firebase:firebase-common:20.4.2] /Users/mimacbook/.gradle/caches/transforms-3/51bfa848fe645b2b913199d3fd60f256/transformed/jetified-firebase-common-20.4.2/AndroidManifest.xml:28:13-36
+194        <provider
+194-->[androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+195            android:name="androidx.startup.InitializationProvider"
+195-->[androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:25:13-67
+196            android:authorities="com.huertohogar.androidx-startup"
+196-->[androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:26:13-68
+197            android:exported="false" >
+197-->[androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:27:13-37
+198            <meta-data
+198-->[androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+199                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+199-->[androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+200                android:value="androidx.startup" />
+200-->[androidx.emoji2:emoji2:1.4.0] /Users/mimacbook/.gradle/caches/transforms-3/32443be795e19a0a720232354c6a769c/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+201            <meta-data
+201-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+202                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+202-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+203                android:value="androidx.startup" />
+203-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mimacbook/.gradle/caches/transforms-3/cf6f42075bab443e5faf1e7ad7577215/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+204            <meta-data
+204-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+205                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+205-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+206                android:value="androidx.startup" />
+206-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+207        </provider>
+208
+209        <receiver
+209-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:29:9-33:20
+210            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+210-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:30:13-85
+211            android:enabled="true"
+211-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:31:13-35
+212            android:exported="false" >
+212-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:32:13-37
+213        </receiver>
+214
+215        <service
+215-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:35:9-38:40
+216            android:name="com.google.android.gms.measurement.AppMeasurementService"
+216-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:36:13-84
+217            android:enabled="true"
+217-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:37:13-35
+218            android:exported="false" />
+218-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:38:13-37
+219        <service
+219-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:39:9-43:72
+220            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+220-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:40:13-87
+221            android:enabled="true"
+221-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:41:13-35
+222            android:exported="false"
+222-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:42:13-37
+223            android:permission="android.permission.BIND_JOB_SERVICE" />
+223-->[com.google.android.gms:play-services-measurement:21.5.0] /Users/mimacbook/.gradle/caches/transforms-3/abbd2c939d37fcaa5907675baf82d4d5/transformed/jetified-play-services-measurement-21.5.0/AndroidManifest.xml:43:13-69
+224
+225        <uses-library
+225-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+226            android:name="android.ext.adservices"
+226-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+227            android:required="false" />
+227-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/mimacbook/.gradle/caches/transforms-3/4f4e8ab89aebdc3f3447097264f6f1fc/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+228
+229        <meta-data
+229-->[com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+230            android:name="com.google.android.gms.version"
+230-->[com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+231            android:value="@integer/google_play_services_version" />
+231-->[com.google.android.gms:play-services-basement:18.1.0] /Users/mimacbook/.gradle/caches/transforms-3/419c21d8e1f566720c7c576a68db8169/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+232
+233        <service
+233-->[androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+234            android:name="androidx.room.MultiInstanceInvalidationService"
+234-->[androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+235            android:directBootAware="true"
+235-->[androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+236            android:exported="false" />
+236-->[androidx.room:room-runtime:2.6.1] /Users/mimacbook/.gradle/caches/transforms-3/d000ed7aa439a6eee92caa0c0b044221/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+237
+238        <receiver
+238-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+239            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+239-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+240            android:directBootAware="false"
+240-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+241            android:enabled="true"
+241-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+242            android:exported="true"
+242-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+243            android:permission="android.permission.DUMP" >
+243-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+244            <intent-filter>
+244-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+245                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+245-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+245-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+246            </intent-filter>
+247            <intent-filter>
+247-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+248                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+248-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+248-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+249            </intent-filter>
+250            <intent-filter>
+250-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+251                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+251-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+251-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+252            </intent-filter>
+253            <intent-filter>
+253-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+254                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+254-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+254-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/mimacbook/.gradle/caches/transforms-3/5a7849ea045cfeba9d737592f0855dd5/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+255            </intent-filter>
+256        </receiver>
+257    </application>
+258
+259</manifest>

@@ -1,5 +1,6 @@
 package com.huertohogar.ui.screens.dashboard
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -8,6 +9,7 @@ import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.ShoppingCart
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.AdminPanelSettings
 import androidx.compose.material.icons.filled.Notifications
@@ -19,10 +21,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
 import coil.compose.AsyncImage
+import com.huertohogar.R
 import com.huertohogar.core.navigation.Screen
 import java.util.Calendar
 
@@ -49,21 +53,20 @@ fun ProductListScreen(
         topBar = {
             TopAppBar(
                 title = {
-                    Column {
-                        if (uiState.userName.isNotEmpty()) {
-                            Text(
-                                text = "$greeting, ${uiState.userName}",
-                                style = MaterialTheme.typography.titleMedium,
-                                fontWeight = FontWeight.Bold
-                            )
-                            Text(
-                                text = "Bienvenido a Huerto Hogar",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        } else {
-                            Text("Huerto Hogar")
-                        }
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Image(
+                            painter = painterResource(id = R.drawable.logo_huerto_hogar),
+                            contentDescription = "Logo Huerto Hogar",
+                            modifier = Modifier.size(48.dp)
+                        )
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Text(
+                            text = if (uiState.userName.isNotEmpty()) "$greeting, ${uiState.userName}" else "Huerto Hogar",
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold
+                        )
                     }
                 },
                 actions = {
@@ -79,9 +82,9 @@ fun ProductListScreen(
                     IconButton(onClick = { navController.navigate(Screen.Cart.route) }) {
                         Icon(Icons.Default.ShoppingCart, "Carrito")
                     }
-                    // Botón de Configuración
+                    // Botón de Perfil
                     IconButton(onClick = { navController.navigate(Screen.Settings.route) }) {
-                        Icon(Icons.Default.Settings, "Configuración")
+                        Icon(Icons.Default.Person, "Perfil")
                     }
                 }
             )

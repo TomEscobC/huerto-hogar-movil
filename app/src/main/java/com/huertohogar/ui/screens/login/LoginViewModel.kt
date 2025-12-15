@@ -84,6 +84,32 @@ class LoginViewModel(
         }
     }
     
+    /**
+     * Called when biometric authentication succeeds.
+     * Checks if there's an existing session or stored credentials.
+     */
+    fun onBiometricSuccess() {
+        viewModelScope.launch {
+            _uiState.value = _uiState.value.copy(isLoading = true, errorMessage = null)
+
+            // Check if user is already logged in (session exists)
+            val currentUser = authRepository.currentUser()
+            if (currentUser != null) {
+                _uiState.value = _uiState.value.copy(
+                    isLoading = false,
+                    isLoggedIn = true,
+                    errorMessage = null
+                )
+            } else {
+                // No existing session - user needs to login first with credentials
+                _uiState.value = _uiState.value.copy(
+                    isLoading = false,
+                    errorMessage = "Por favor, inicia sesión primero con tu correo y contraseña. Después podrás usar la autenticación biométrica."
+                )
+            }
+        }
+    }
+
     fun registerUser(displayName: String? = null) {
         // Validate form before attempting registration
         validateForm()

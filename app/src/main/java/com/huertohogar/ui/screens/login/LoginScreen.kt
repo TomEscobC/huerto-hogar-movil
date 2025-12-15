@@ -9,6 +9,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Error
+import androidx.compose.material.icons.filled.Face
 import androidx.compose.material.icons.filled.Visibility
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material3.*
@@ -16,6 +17,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.scale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -23,9 +25,12 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
 import com.huertohogar.R
+import com.huertohogar.core.auth.BiometricAuthHelper
+import com.huertohogar.core.auth.BiometricStatus
 import com.huertohogar.core.navigation.Screen
 import com.huertohogar.ui.components.forms.ValidatedInputField
 
@@ -35,6 +40,13 @@ fun LoginScreen(
     viewModel: LoginViewModel
 ) {
     val uiState by viewModel.uiState.collectAsState()
+    val context = LocalContext.current
+    val activity = context as? FragmentActivity
+
+    // Biometric authentication
+    val biometricHelper = remember { BiometricAuthHelper(context) }
+    val biometricStatus = remember { biometricHelper.canAuthenticate() }
+    var biometricError by remember { mutableStateOf<String?>(null) }
 
     // Animación del logo
     val infiniteTransition = rememberInfiniteTransition(label = "logo")
@@ -54,6 +66,28 @@ fun LoginScreen(
             navController.navigate(Screen.Dashboard.route) {
                 popUpTo(Screen.Login.route) { inclusive = true }
             }
+        }
+    }
+
+    // Function to trigger biometric authentication
+    fun triggerBiometricAuth() {
+        activity?.let { fragmentActivity ->
+            biometricHelper.authenticate(
+                activity = fragmentActivity,
+                title = "Reconocimiento Facial",
+                subtitle = "Usa tu rostro o huella para acceder",
+                negativeButtonText = "Usar contraseña",
+                onSuccess = {
+                    // On biometric success, try to login with stored credentials or navigate directly
+                    viewModel.onBiometricSuccess()
+                },
+                onError = { error ->
+                    biometricError = error
+                },
+                onFailed = {
+                    biometricError = "No se pudo verificar tu identidad"
+                }
+            )
         }
     }
 
@@ -150,6 +184,79 @@ fun LoginScreen(
                 text = "Crear Cuenta",
                 style = MaterialTheme.typography.titleMedium
             )
+        }
+
+        // Botón de autenticación biométrica (Face/Fingerprint)
+        if (biometricStatus == BiometricStatus.AVAILABLE) {
+            Spacer(modifier = Modifier.height(24.dp))
+
+            Divider(
+                modifier = Modifier.padding(horizontal = 32.dp),
+                color = MaterialTheme.colorScheme.outlineVariant
+            )
+
+            Spacer(modifier = Modifier.height(16.dp))
+
+            Text(
+                text = "O accede con",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+
+            Spacer(modifier = Modifier.height(12.dp))
+
+            FilledTonalButton(
+                onClick = { triggerBiometricAuth() },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(50.dp),
+                enabled = !uiState.isLoading,
+                shape = MaterialTheme.shapes.medium
+            ) {
+                Icon(
+                    imageVector = Icons.Default.Face,
+                    contentDescription = null,
+                    modifier = Modifier.size(24.dp)
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                Text(
+                    text = "Reconocimiento Facial",
+                    style = MaterialTheme.typography.titleMedium
+                )
+            }
+        }
+
+        // Error de biometría
+        AnimatedVisibility(
+            visible = biometricError != null,
+            enter = fadeIn() + slideInVertically(),
+            exit = fadeOut() + slideOutVertically()
+        ) {
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 16.dp),
+                colors = CardDefaults.cardColors(
+                    containerColor = MaterialTheme.colorScheme.errorContainer
+                )
+            ) {
+                Row(
+                    modifier = Modifier.padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Error,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.error
+                    )
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text(
+                        text = biometricError ?: "",
+                        color = MaterialTheme.colorScheme.onErrorContainer,
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+                }
+            }
         }
 
         // Mensaje de error con animación

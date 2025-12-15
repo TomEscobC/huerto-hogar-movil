@@ -1,5 +1,6 @@
 package com.huertohogar.ui.screens.settings
 
+import android.net.Uri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.huertohogar.data.repositories.FirebaseAuthRepository
@@ -35,10 +36,16 @@ class SettingsViewModel(
         }
     }
     
+    fun updateProfilePhoto(uri: Uri) {
+        _uiState.value = _uiState.value.copy(
+            profilePhotoUri = uri
+        )
+    }
+
     fun changePassword() {
         // In a real app, this would implement password change functionality
     }
-    
+
     fun deleteAccount() {
         // In a real app, this would implement account deletion with confirmation
     }
@@ -48,5 +55,6 @@ data class SettingsUiState(
     val userEmail: String = "",
     val userName: String = "",
     val userSignedOut: Boolean = false,
-    val errorMessage: String? = null
+    val errorMessage: String? = null,
+    val profilePhotoUri: Uri? = null
 )
